@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "dao",
+    "funding",
+    "revenue",
+]
+resolver = "2"
